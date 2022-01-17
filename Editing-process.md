@@ -1,0 +1,1 @@
+Please find here thorough guides for how to edit and create pages on CIGIOnline.
