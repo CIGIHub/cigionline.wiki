@@ -1,0 +1,1 @@
+Select pages can be protected via 0Auth
